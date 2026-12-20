@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Томкины и Деляевы из Баевки — Яндекс Поиск по архивам</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Mono&display=swap">
+<style>
+:root{
+  --paper:#eef1ee; --sheet:#f8faf8; --ink:#1d2733; --muted:#5d6b73; --rule:#c9d3cf;
+  --accent:#2b5d7a; --accent-soft:#dbe7ee;
+  --line:#a8361c; --line-bg:#f7e4dc;
+  --ok:#2f6b3f; --ok-bg:#dcebdf; --hyp:#8a5a00; --hyp-bg:#f6e8c8; --known:#44505a; --known-bg:#e3e8ea;
+  --f-display:"Alegreya", "Georgia", serif; --f-body:"PT Sans", "Helvetica Neue", Arial, sans-serif; --f-mono:"PT Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#141a1f; --sheet:#1b2329; --ink:#e3e9ec; --muted:#9aa8b0; --rule:#34424b;
+  --accent:#8fc0dc; --accent-soft:#223543; --line:#f08f70; --line-bg:#3b2620;
+  --ok:#9fd2ab; --ok-bg:#1f3526; --hyp:#e9c47a; --hyp-bg:#3a2f18; --known:#c3ccd2; --known-bg:#2a333a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#141a1f; --sheet:#1b2329; --ink:#e3e9ec; --muted:#9aa8b0; --rule:#34424b;
+  --accent:#8fc0dc; --accent-soft:#223543; --line:#f08f70; --line-bg:#3b2620;
+  --ok:#9fd2ab; --ok-bg:#1f3526; --hyp:#e9c47a; --hyp-bg:#3a2f18; --known:#c3ccd2; --known-bg:#2a333a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 var(--f-body);padding-inline:16px;padding-block:0 48px;margin:0}
+.wrap{max-width:1080px;margin:0 auto}
+header{padding-block:40px 28px;border-bottom:2px solid var(--ink);display:grid;gap:18px}
+.eyebrow{font:13px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(34px,6vw,58px)/1.05 var(--f-display);margin:0;text-wrap:balance}
+.lede{max-width:none;margin:0;font-size:17px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.meta{font:13px var(--f-mono);color:var(--muted)}
+.meta a{color:var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;font:14px var(--f-mono);color:var(--muted)}
+.stats b{color:var(--ink);font-weight:400;font-size:20px;margin-right:6px}
+section{padding-block:28px 8px}
+h2{font:700 26px/1.2 var(--f-display);margin:0 0 12px}
+h3.tt{font:700 19px/1.2 var(--f-display);margin:22px 0 8px}
+p.tn{margin:-2px 0 10px;max-width:80ch;color:var(--muted);font-size:14.5px}
+p.tn.tnj{max-width:none;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-block;font:12px/1.2 var(--f-mono);padding:4px 8px;border-radius:3px;white-space:nowrap;letter-spacing:.01em}
+.p-ok{background:var(--ok-bg);color:var(--ok)}
+.p-hyp{background:var(--hyp-bg);color:var(--hyp)}
+.p-known{background:var(--known-bg);color:var(--known)}
+.p-line{background:var(--line);color:#fff}
+.tools{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+button,input{font:14px var(--f-body);color:var(--ink)}
+button{background:var(--sheet);border:1px solid var(--rule);padding:6px 12px;border-radius:3px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button.ln{border-color:var(--line);color:var(--line)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input{background:var(--sheet);border:1px solid var(--rule);padding:6px 10px;border-radius:3px;min-width:0;width:210px}
+.treebox{background:var(--sheet);border:1px solid var(--rule);padding:18px 14px 18px 10px;overflow-x:auto;margin-top:10px}
+ul.tree,ul.tree ul{list-style:none;margin:0;padding:0}
+ul.tree ul{margin-left:18px;padding-left:16px;border-left:1px solid var(--rule)}
+ul.tree ul.lnul{border-left:2px solid var(--line)}
+ul.tree li{position:relative;padding-top:8px}
+ul.tree ul>li::before{content:"";position:absolute;left:-16px;top:26px;width:14px;border-top:1px solid var(--rule)}
+ul.tree ul.lnul>li.ln::before{border-top:2px solid var(--line);left:-17px;width:15px}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+.node{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:start;padding:8px 10px;border:1px solid transparent;border-radius:6px;max-width:100%}
+.node.fx{display:block;padding-top:0;padding-left:32px}
+.body{display:block;min-width:0;overflow-wrap:anywhere}
+summary .node{border-color:var(--rule);background:var(--paper)}
+li.ln>.node:not(.fx),li.ln>details>summary .node{background:var(--line-bg);border-color:var(--line);border-left-width:4px}
+li.ln>.node:not(.fx) .nm,li.ln>details>summary .node .nm{color:var(--line)}
+li.target>.node:not(.fx){box-shadow:0 0 0 3px var(--line-bg),0 0 0 4px var(--line)}
+.tw{font:12px var(--f-mono);color:var(--muted);width:12px;display:inline-block;margin-top:6px}
+details[open]>summary .tw::before{content:"−"} details:not([open])>summary .tw::before{content:"+"}
+.leaf .tw::before{content:"·"}
+.nm{font-weight:700}
+.gen-1 .nm,.gen-2 .nm,.gen-3 .nm,.gen-4 .nm{font-family:var(--f-display);font-size:18px;font-weight:700}
+.yrs{font:13px var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums;margin-left:6px}
+.info{font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:3px}
+.info .sp{color:var(--ink)}
+.note{display:block;font-size:14.5px;line-height:1.5;max-width:78ch;margin-top:5px}
+.src{font:12px var(--f-mono);display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:3px}
+.src a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+.src a:hover{border-bottom-color:var(--accent)}
+details.refs{margin-top:4px}
+details.refs>summary{font:12px var(--f-mono);color:var(--accent);cursor:pointer;list-style:none;padding:2px 0}
+details.refs>summary::before{content:"▸ "}details.refs[open]>summary::before{content:"▾ "}
+ol.facts{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px;max-width:80ch}
+ol.facts li{padding:0;font-size:14.5px;line-height:1.5}
+ol.facts .fy{font:700 12px/1 var(--f-body);color:var(--ink);background:var(--rule);border-radius:3px;padding:3px 6px;margin-right:8px;vertical-align:1px;font-variant-numeric:tabular-nums}
+ol.facts .src{margin-top:3px}
+.kinp{display:inline-block;font:700 11.5px/1.35 var(--f-body);color:var(--line);background:var(--line-bg);border:1px solid var(--line);border-radius:999px;padding:0 7px;white-space:nowrap}
+.hit>.node:not(.fx),.hit>details>summary .node{outline:2px solid var(--accent);background:var(--accent-soft)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:var(--sheet);border:1px solid var(--rule);padding:16px}
+.card h3{font:700 18px var(--f-display);margin:0 0 8px}
+.card p,.card li{font-size:14.8px;line-height:1.5;margin:0 0 8px}
+.card ul{padding-left:18px;margin:0}
+.card a{color:var(--accent)}
+.revbox{overflow-x:auto;border:1px solid var(--rule);background:var(--sheet);margin-top:12px}
+table.rev{border-collapse:collapse;width:100%;min-width:640px;font-size:14.5px}
+table.rev th,table.rev td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+table.rev thead th{font:13px var(--f-mono);color:var(--muted);background:var(--paper);position:sticky;top:0}
+table.rev td a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft);display:inline-block;margin:1px 8px 1px 0}
+table.rev td a:hover{border-bottom-color:var(--accent)}
+table.rev td.srcs{min-width:210px}
+.revline{font-weight:700}
+.mt{background:var(--sheet);border:1px solid var(--rule);padding:14px 14px 10px;overflow-x:auto;margin-top:12px}
+.mt-grid{display:grid;row-gap:6px;min-width:820px;font:12px var(--f-mono);color:var(--muted)}
+.mt-lab{grid-column:1;align-self:center;color:var(--ink);font:700 13px var(--f-body);padding-right:8px}
+.mt-y{height:22px;border:1px dashed var(--rule);border-left:none;background:transparent}
+.mt-y.on{background:var(--accent);border:1px solid var(--accent);border-left:none}
+.mt-y.post{background:repeating-linear-gradient(135deg,transparent,transparent 3px,var(--known-bg) 3px,var(--known-bg) 5px);border-color:var(--muted)}
+.mt-y.dec{border-left:1px solid var(--muted)}
+.mt-dec{font-size:11px;white-space:nowrap;align-self:end}
+.mt-ev{position:relative;height:16px}
+.mt-ev span{position:absolute;left:0;bottom:0;white-space:nowrap;font-size:11px;color:var(--ink)}
+.mt-ev span::before{content:"▼ ";color:var(--line)}
+.mt-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font:12px var(--f-mono);color:var(--muted)}
+.mt-legend i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--rule);font:13px var(--f-mono);color:var(--muted);text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+footer a{color:var(--accent)}
+@media (max-width:700px){.tools{margin-left:0}input{width:100%}ul.tree ul{margin-left:6px;padding-left:10px}ul.tree ul>li::before{left:-10px;width:9px}ul.tree ul.lnul>li.ln::before{left:-11px;width:10px}.treebox{padding:10px 6px 10px 4px}.node{padding:6px;gap:2px 5px}.node.fx{padding-left:20px}.yrs{display:block;margin:0}}
+@media (prefers-reduced-motion:no-preference){.hit>.node:not(.fx),.hit>details>summary .node{transition:background .2s}}
+.lb{position:fixed;inset:0;z-index:1000;background:#0b0d0f;display:none;overflow:auto;overscroll-behavior:contain}
+.lb.on{display:block}
+.lb .stage{min-height:100%;display:flex;align-items:center;justify-content:center;padding:56px 12px 44px}
+.lb img{max-width:100%;max-height:calc(100vh - 100px);object-fit:contain;cursor:zoom-in;background:#222;box-shadow:0 4px 30px rgba(0,0,0,.5)}
+.lb.zoom .stage{display:block;padding:56px 0 44px}
+.lb.zoom img{max-width:none;max-height:none;cursor:zoom-out;display:block;margin:0 auto}
+.lb .x{position:fixed;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.55);color:#fff;font:28px/1 var(--f-body);cursor:pointer;display:grid;place-items:center}
+.lb .x:hover,.lb .x:focus-visible{background:rgba(255,255,255,.18);outline:2px solid #fff;outline-offset:2px}
+.lb .cap{position:fixed;left:0;right:60px;top:0;padding:14px 16px;color:#e8eef1;font:13px/1.4 var(--f-mono);text-shadow:0 1px 2px #000;background:linear-gradient(#0b0d0fcc,transparent);z-index:2}
+.lb .cap a{color:#9fd0ee;pointer-events:auto}
+.lb .hint{position:fixed;left:0;right:0;bottom:0;padding:10px 16px;color:#aab6bc;font:12px var(--f-body);text-align:center;pointer-events:none;background:linear-gradient(transparent,#0b0d0f99)}
+.lb .load{color:#cfd8dc;font:14px var(--f-body);position:fixed;top:50%;left:0;right:0;text-align:center}
+body.lb-open{overflow:hidden}
+
+.docgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.doccard{background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--accent);padding:14px 16px;font-size:14px;line-height:1.45}
+.doccard h3{margin:0 0 6px;font-size:16px}
+.doccard ul{margin:6px 0 0;padding-left:18px}
+.doccard li{margin:3px 0}
+.doccard a{overflow-wrap:anywhere}
+.small{font-size:13px;color:var(--muted)}
+.revfile{font-family:var(--f-mono);font-size:12px;white-space:nowrap}
+h3.sub{margin:22px 0 8px;font-size:18px}
+.keys{margin:0;padding-left:20px;display:grid;gap:6px;font-size:16px;max-width:90ch}
+.keys li::marker{color:var(--line)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 8px;font:13px var(--f-mono)}
+nav.toc a{color:var(--accent);text-decoration:none;border:1px solid var(--rule);background:var(--sheet);border-radius:3px;padding:4px 9px}
+nav.toc a:hover{border-color:var(--accent)}
+section[id]{scroll-margin-top:12px}
+ul.res{margin:0;padding-left:18px;display:grid;gap:4px}
+.info .kinp{font-weight:400}
+.spk{margin-left:4px}
+details.note{margin:8px 0 4px;border:1px solid var(--rule);border-left:4px solid var(--accent);background:var(--sheet);max-width:80ch}
+details.note>summary{padding:8px 12px;font:700 14px var(--f-body);color:var(--accent);cursor:pointer;list-style:none;background:var(--accent-soft)}
+details.note>summary:hover{text-decoration:underline}
+details.note.bare>summary{display:none}details.note.bare:not([open]){display:none}
+a.nlink{color:var(--accent);text-decoration:none;border-bottom:1px dashed var(--accent);cursor:pointer}a.nlink:hover{background:var(--accent-soft)}
+details.note>summary::before{content:"▸ "}details.note[open]>summary::before{content:"▾ "}
+details.note .nb{padding:0 14px 10px;font-size:14.5px;line-height:1.5}
+details.note h4{font:700 16px var(--f-display);margin:10px 0 6px}
+ul.tree details.note ul,details.note ul{margin:0 0 6px;padding-left:20px;border-left:none;list-style:disc}ul.tree details.note li,details.note li{margin:3px 0;padding-top:0}ul.tree details.note li::before{display:none}details.note ul ul{list-style:circle}
+details.note a{color:var(--accent)}
+.warnbox{background:var(--hyp-bg);border:1px solid #dcc48a;padding:10px 12px;font-size:13.5px;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Село Баевка Хвалынского уезда Саратовской губ. · Михаило-Архангельская (Архангельская) церковь · ГАУО, ф. 134</div>
+  <h1>Томкины и Деляевы из Баевки</h1>
+  <p class="lede">Поиск вёлся по метрикам Михаило-Архангельской церкви с. Баевка Хвалынского уезда (ГАУО, ф. 134 — Симбирская духовная консистория) и по ревизиям Баевки в ГАСО. Покровская церковь с. Баевка Кузоватовского района — другое село, её записи не использованы.</p>
+  <div class="meta">Исходные поисковые ссылки: <a href="https://yandex.ru/archive/search?text=%D0%94%D0%B5%D0%BB%D1%8F%D0%B5%D0%B2&archiveId=8d48581c-aa6b-449d-a08f-b9cff3611f99&is_digitized=0&searchZone=name%3Bsheet&rankMode=by_relevance&index=archive&excludeSeen=0" target="_blank" rel="noopener">«Деляев» в ГАУО ↗</a> · <a href="https://yandex.ru/archive/search?text=%D0%A2%D0%BE%D0%BC%D0%BA%D0%B8%D0%BD&archiveId=8d48581c-aa6b-449d-a08f-b9cff3611f99&is_digitized=0&searchZone=name%3Bsheet&rankMode=by_relevance&index=archive&excludeSeen=0" target="_blank" rel="noopener">«Томкин» в ГАУО ↗</a></div>
+  <nav class="toc" aria-label="Разделы">
+    <a href="#match">Сопоставление</a><a href="#trees-sec">Деревья</a>
+  </nav>
+</header>
+
+<section id="match">
+  <h2>Сопоставление с исходными данными</h2>
+  <div class="toolbar" style="margin-bottom:8px">
+    <div class="legend">
+      <span class="pill p-ok">сверено на оригинале скана</span>
+      <span class="pill p-known">по расшифровке / записям</span>
+      <span class="pill p-hyp">по вашим данным или отчеству</span>
+      <span class="pill p-line">линия предков</span>
+    </div>
+  </div>
+  <div class="revbox">
+    <table class="rev">
+      <thead><tr><th scope="col">Исходные данные</th><th scope="col">Итог</th><th scope="col">Что найдено в архиве</th><th scope="col">Источники</th></tr></thead>
+      <tbody id="matchbody"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="trees-sec">
+  <h2>Родословные деревья</h2>
+  <ul class="tn" style="margin:0 0 10px;padding-left:20px;max-width:none;text-align:justify;hyphens:auto;-webkit-hyphens:auto">
+    <li><b>Пётр Дмитриевич Томкин</b> (род. 1913) и <b>Варвара Тимофеевна Деляева</b> (род. 1914) — муж и жена. Ниже два дерева: предки Петра (Томкины) и предки Варвары (Деляевы).</li>
+    <li>Отчества даны в современной форме. В документах они записаны по-старому: «Космин», «Феодоров», «Маркелов».</li>
+  </ul>
+  <div class="toolbar">
+    <div class="tools" style="margin-left:0">
+      <label for="q" class="meta" style="align-self:center">Поиск</label>
+      <input id="q" type="search" placeholder="имя, напр. Косма или Мария">
+      <button id="lineTomkin" class="ln" type="button">Линия Томкиных</button>
+      <button id="lineDelyaev" class="ln" type="button">Линия Деляевых</button>
+      <button id="openAll" type="button">Развернуть всё</button>
+      <button id="closeAll" type="button">Свернуть</button>
+    </div>
+  </div>
+  <div id="trees"></div>
+</section>
+
+<footer>Источники: Государственный архив Ульяновской области (ГАУО), фонд 134 (Симбирская духовная консистория): оп. 10 д. 150, 151; оп. 11 д. 145; оп. 14 д. 787, д. 788, д. 790, д. 791; оп. 15 д. 74, д. 75, д. 78; оп. 32 д. 265, д. 266, д. 268, д. 269, д. 377, д. 378, д. 379; оп. 36 д. 277, 278; оп. 39 д. 394, д. 395. Сканы и расшифровки метрик — <a href="https://yandex.ru/archive" target="_blank" rel="noopener">Яндекс Поиск по архивам</a>; ревизии и перепечатки — ЕАИС <a href="https://archivesaratov.ru" target="_blank" rel="noopener">ГАСО</a> и <a href="https://forum.vgd.ru/1864/106490/0.htm?a=stdforum_view&amp;o=" target="_blank" rel="noopener">форум ВГД</a>. Локальные копии оригиналов — в папке <code>IMG</code>: 20 листов метрик, 5 разворотов 9-й ревизии 1850 г. и 3 разворота 10-й ревизии 1858 г. (семьи Томкиных № 30 и Лариона Деляева № 129). Карточки с зелёной пометкой сверены по оригиналам сканов. Даты до 1918 г. — старый стиль (юлианский), пересчёт на новый стиль дан справочно. Исследование: И. Будков, 2026; дополнено брачными записями 20.12.2026.</footer>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Скан документа" hidden>
+  <div class="cap" id="lbCap"></div>
+  <button class="x" id="lbX" type="button" aria-label="Закрыть">×</button>
+  <div class="load" id="lbLoad">Загрузка скана…</div>
+  <div class="stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <div class="hint">Клик по скану — полный размер / вписать в экран · Esc или × — закрыть</div>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const yurl=k=>S[k].url||`https://yandex.ru/archive/catalog/${S[k].u}/${S[k].sc}`;
+const shifr=k=>S[k].lbl||S[k].lblShort||k;
+function cleanT(s){return String(s.t||shifr(s)).replace(/\s*[↗⤢]+$/,'')}
+function srcLinks(ks){
+  if(!ks||!ks.length)return '';
+  return ks.filter(k=>S[k]).map(k=>{
+    const s=S[k];
+    if(s.img){
+      return `<span style="display:inline-flex;gap:6px;white-space:nowrap;margin:1px 6px 1px 0"><a href="IMG/${encodeURIComponent(s.img)}" class="scan" data-k="${k}" title="Открыть оригинал скана: ${esc(shifr(k))}">${esc(cleanT(s))} ⤢</a><a href="${yurl(k)}" target="_blank" rel="noopener" title="${esc(shifr(k))}" style="margin:0">${s.u ? 'Я ↗' : 'источник ↗'}</a></span>`;
+    }
+    return `<a href="${yurl(k)}" target="_blank" rel="noopener" title="${esc(shifr(k))}">${esc(cleanT(s))}${s.u ? '' : ' ↗'}</a>`;
+  }).join('');
+}
+const kinText=t=>esc(t).replace(/\[\[(\w+)\|([^\]]+)\]\]/g,'<a href="#" class="nlink" data-nk="$1">$2</a>').replace(/((?:[А-ЯЁ][а-яё]+ ){1,2}[А-ЯЁ][а-яё]+) \(([^()]*(?:дяд|тёт|брат|сестр|родств|родня|крестн|муж |жена|племян|дед|свёкр|невестк)[^()]*)\)/g,'<b>$1</b> <span class="kinp">$2</span>');
+function plural(n){const a=n%10,b=n%100;if(a===1&&b!==11)return'ребёнок';if(a>=2&&a<=4&&(b<10||b>=20))return'ребёнка';return'детей'}
+function stPill(p){
+  const st=p.st||'known';
+  const lbl=p.stl||(st==='ok'?'сверено на скане':st==='hyp'?'гипотеза':'по расшифровке');
+  return `<span class="pill p-${st}">${esc(lbl)}</span>`;
+}
+function nodeHTML(n,kids){
+  const p=P[n.id];
+  const info=[];
+  if(p.kin)info.push(`<span class="kinp">${esc(p.kin)}</span>`);
+  if(p.line)info.push(`<span class="pill p-line">${p.tlbl?esc(p.tlbl):'линия предков'}</span>`);
+  info.push(stPill(p));
+  const sp=n.sp||[];
+  if(sp.length)info.push(`<span>∞ ${sp.map(s=>`<span class="sp">${esc(P[s].n)}</span>${P[s].kin?` <span class="kinp spk">${esc(P[s].kin)}</span>`:''}${P[s].y?` <span class="yrs">${esc(P[s].y)}</span>`:''}`).join('; ')}</span>`);
+  if(kids)info.push(`<span>${kids} ${plural(kids)}</span>`);
+  let h=`<span class="tw" aria-hidden="true"></span><span class="body"><span class="nm">${esc(p.n)}</span>${p.y?`<span class="yrs">${esc(p.y)}</span>`:''}<span class="info">${info.join('')}</span>`;
+  if(p.note)h+=`<span class="note">${esc(p.note)}</span>`;
+  return h+'</span>';
+}
+function factsHTML(p){
+  if(!p||!p.f||!p.f.length)return '';
+  const items=p.f.map(([y,t,ks,nk])=>`<li><span class="fy">${esc(y)}</span>${kinText(t)}${ks&&ks.length?`<span class="src">${srcLinks(ks)}</span>`:''}${nk?[].concat(nk).map(k=>noteHTML(k,true)).join(''):''}</li>`).join('');
+  return `<details class="refs"${p.line||p.open?' open':''}><summary>Факты и источники: ${p.f.length}</summary><ol class="facts">${items}</ol></details>`+(p.ref?noteHTML(p.ref):'');
+}
+function noteHTML(k,bare){const n=typeof NOTES!=='undefined'&&NOTES[k];return n?`<details class="note${bare?' bare':''}" data-k="${k}"><summary>${esc(n.title)}</summary><div class="nb">${n.html}</div></details>`:''}
+document.querySelectorAll('[data-note]').forEach(d=>d.outerHTML=noteHTML(d.dataset.note,!!d.dataset.bare));
+function el(t,c,h){const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function hasLine(n){
+  if(n.id&&P[n.id]&&P[n.id].line)return true;
+  return (n.ch||[]).some(hasLine);
+}
+function build(n,depth){
+  const p=n.id?P[n.id]:null;
+  const li=el('li','gen-'+depth+(p&&p.line?' ln':'')+(p&&p.target?' target':''));
+  const names=[p.n,p.kin||''].concat((n.sp||[]).map(s=>P[s].n+' '+(P[s].kin||''))).join(' ');
+  li.dataset.name=names.toLowerCase();
+  if(n.id)li.dataset.id=n.id;
+  const kids=(n.ch||[]).length;
+  const fh=factsHTML(p);
+  if(kids){
+    const d=el('details');
+    const keep=(n.ch||[]).some(c=>hasLine(c)||(c.id&&P[c.id].open));
+    d.dataset.keep=keep?'1':'';
+    d.open=depth<=4||keep;
+    const s=el('summary');s.appendChild(el('span','node',nodeHTML(n,kids)));d.appendChild(s);
+    const ul=el('ul');
+    if(hasLine(n))ul.className='lnul';
+    n.ch.forEach(k=>ul.appendChild(build(k,depth+1)));d.appendChild(ul);li.appendChild(d);
+    if(fh){const w=el('div','node fx',fh);
+      const place=()=>{if(d.open)d.insertBefore(w,s.nextSibling);else li.insertBefore(w,d.nextSibling)};
+      place();d.addEventListener('toggle',place)}
+  }else{li.classList.add('leaf');li.appendChild(el('span','node',nodeHTML(n,0)));if(fh)li.appendChild(el('div','node fx',fh))}
+  return li;
+}
+
+const box=document.getElementById('trees');
+TREES.forEach(([title,roots,nt,closed])=>{
+  box.appendChild(el('h3','tt',esc(title)));
+  const tb=el('div','treebox'),ul=el('ul','tree');
+  if(roots.some(hasLine))ul.classList.add('lnul');
+  roots.forEach(r=>ul.appendChild(build(r,1)));
+  if(closed)ul.querySelectorAll('details:not(.refs)').forEach((d,j)=>d.open=j===0||!!d.dataset.keep);
+  if(nt)box.appendChild(el('p','tn tnj',esc(nt)));
+  tb.appendChild(ul);box.appendChild(tb);
+});
+
+// Сопоставление с данными пользователя
+document.getElementById('matchbody').innerHTML=MATCH.map(m=>
+  `<tr><td class="revline">${esc(m.user)}</td><td><span class="pill p-${m.st}">${esc(m.stl)}</span></td><td>${Array.isArray(m.res)?`<ul class="res">${m.res.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:esc(m.res)}</td><td class="srcs"><span class="src" style="margin-top:0">${srcLinks(m.src)}</span></td></tr>`
+).join('');
+
+
+
+// Просмотр скана (лайтбокс)
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbX=document.getElementById('lbX'),lbLoad=document.getElementById('lbLoad');let lbFrom=null;
+function openLB(a){
+  const k=a.dataset.k,s=S[k];lbFrom=a;lb.classList.remove('zoom');lbLoad.hidden=false;lbImg.style.visibility='hidden';
+  lbImg.onload=()=>{lbLoad.hidden=true;lbImg.style.visibility=''};
+  lbImg.onerror=()=>{lbLoad.hidden=false;lbImg.style.visibility='';lbLoad.textContent='Скан не найден: '+decodeURIComponent(a.getAttribute('href'))};
+  lbLoad.textContent='Загрузка скана…';lbImg.src=a.getAttribute('href');lbImg.alt=s.t;
+  document.getElementById('lbCap').innerHTML=`${esc(s.t)} — ${esc(shifr(k))} · <a href="${yurl(k)}" target="_blank" rel="noopener">${s.u ? 'Яндекс Архив ↗' : 'Страница источника ↗'}</a>`;
+  lb.hidden=false;lb.classList.add('on');document.body.classList.add('lb-open');lbX.focus();
+}
+function closeLB(){lb.classList.remove('on','zoom');lb.hidden=true;document.body.classList.remove('lb-open');lbImg.removeAttribute('src');if(lbFrom)lbFrom.focus()}
+lbX.onclick=closeLB;
+document.addEventListener('click',e=>{
+  const nl=e.target.closest('a.nlink');if(nl){e.preventDefault();e.stopPropagation();const sel=`details.note[data-k="${nl.dataset.nk}"]`;let c=nl.parentElement,d=null;while(c&&!d){d=c.querySelector(':scope > '+sel);if(!d){let n=c.nextElementSibling;while(n&&n.matches('details.note')){if(n.matches(sel)){d=n;break}n=n.nextElementSibling}}c=c.parentElement}if(d)d.open=!d.open;return}
+  const rs=e.target.closest('details.refs>summary, details.note>summary');if(rs){e.preventDefault();rs.parentElement.open=!rs.parentElement.open;return}
+  const sc=e.target.closest('a.scan');if(sc){e.preventDefault();e.stopPropagation();openLB(sc);return}
+  if(e.target.closest('.src a, .info, .note, ol.facts')&&e.target.closest('summary')){if(!e.target.closest('a'))e.preventDefault()}
+},true);
+lb.addEventListener('click',e=>{
+  if(e.target.closest('.cap a'))return;
+  if(e.target===lbImg){
+    const r=lbImg.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;
+    lb.classList.toggle('zoom');
+    if(lb.classList.contains('zoom')){lb.scrollLeft=lbImg.offsetWidth*fx-innerWidth/2;lb.scrollTop=lbImg.offsetTop+lbImg.offsetHeight*fy-innerHeight/2}
+    return;
+  }
+  if(e.target!==lbX)closeLB();
+});
+document.addEventListener('keydown',e=>{if(lb.classList.contains('on')&&e.key==='Escape'){e.preventDefault();closeLB()}});
+
+// Инструменты дерева
+const all=()=>box.querySelectorAll('details:not(.refs)');
+document.getElementById('openAll').onclick=()=>all().forEach(d=>d.open=true);
+document.getElementById('closeAll').onclick=()=>box.querySelectorAll('ul.tree').forEach(t=>t.querySelectorAll('details:not(.refs)').forEach((d,i)=>d.open=i===0));
+const smooth=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+function reveal(li){let p=li.parentElement;while(p&&p!==box){if(p.tagName==='DETAILS'&&!p.classList.contains('refs'))p.open=true;p=p.parentElement}}
+function jumpToTarget(tid){
+  const li=box.querySelector(`li[data-id="${tid}"]`);
+  if(!li)return;
+  reveal(li);
+  const d=li.querySelector(':scope > details');if(d)d.open=true;
+  li.scrollIntoView({block:'center',behavior:smooth()});
+}
+document.getElementById('lineTomkin').onclick=()=>jumpToTarget('pTomkin');
+document.getElementById('lineDelyaev').onclick=()=>jumpToTarget('varvaraD');
+document.getElementById('q').addEventListener('input',e=>{
+  const q=e.target.value.trim().toLowerCase();
+  box.querySelectorAll('li').forEach(li=>li.classList.remove('hit'));
+  if(q.length<2)return;
+  let first=null;
+  box.querySelectorAll('li').forEach(li=>{if(li.dataset.name&&li.dataset.name.includes(q)){li.classList.add('hit');reveal(li);if(!first)first=li}});
+  if(first)first.scrollIntoView({block:'center',behavior:smooth()});
+});
+
+
+})();
+</script>
+</body>
+</html>
