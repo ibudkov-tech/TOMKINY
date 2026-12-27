@@ -157,6 +157,14 @@ details.note{margin:8px 0 4px;border:1px solid var(--rule);border-left:4px solid
 details.note>summary{padding:8px 12px;font:700 14px var(--f-body);color:var(--accent);cursor:pointer;list-style:none;background:var(--accent-soft)}
 details.note>summary:hover{text-decoration:underline}
 details.note.bare>summary{display:none}details.note.bare:not([open]){display:none}
+details.note .ex{white-space:pre-line;font:13px/1.55 var(--f-mono);background:var(--paper);border:1px solid var(--rule);padding:8px 10px;max-height:420px;overflow:auto}
+details.note .xt{overflow-x:auto;border:1px solid var(--rule);background:var(--paper);margin:0 0 8px;max-height:480px;overflow-y:auto}
+table.rev.xtab{min-width:0;font-size:13px}
+table.rev.xtab th{font:12px var(--f-body);color:var(--muted);text-align:center;vertical-align:bottom;background:var(--sheet)}
+table.rev.xtab td{padding:2px 8px;border-bottom:none;vertical-align:bottom;border-left:1px solid var(--rule);text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.rev.xtab td.xn{text-align:left;white-space:normal;min-width:240px;font-family:var(--f-display);font-size:14px}
+table.rev.xtab th:first-child,table.rev.xtab td:first-child{border-left:none}
+details.note.xn h4{font:700 14px var(--f-body);margin:8px 0 6px}
 a.nlink{color:var(--accent);text-decoration:none;border-bottom:1px dashed var(--accent);cursor:pointer}a.nlink:hover{background:var(--accent-soft)}
 details.note>summary::before{content:"▸ "}details.note[open]>summary::before{content:"▾ "}
 details.note .nb{padding:0 14px 10px;font-size:14.5px;line-height:1.5}
@@ -215,7 +223,7 @@ details.note a{color:var(--accent)}
   <div id="trees"></div>
 </section>
 
-<footer>Источники: Государственный архив Ульяновской области (ГАУО), фонд 134 (Симбирская духовная консистория): оп. 10 д. 150, 151; оп. 11 д. 145; оп. 14 д. 787, д. 788, д. 790, д. 791; оп. 15 д. 74, д. 75, д. 78; оп. 32 д. 265, д. 266, д. 268, д. 269, д. 377, д. 378, д. 379; оп. 36 д. 277, 278; оп. 39 д. 394, д. 395. Сканы и расшифровки метрик — <a href="https://yandex.ru/archive" target="_blank" rel="noopener">Яндекс Поиск по архивам</a>; ревизии и перепечатки — ЕАИС <a href="https://archivesaratov.ru" target="_blank" rel="noopener">ГАСО</a> и <a href="https://forum.vgd.ru/1864/106490/0.htm?a=stdforum_view&amp;o=" target="_blank" rel="noopener">форум ВГД</a>. Локальные копии оригиналов — в папке <code>IMG</code>: 20 листов метрик, 5 разворотов 9-й ревизии 1850 г. и 3 разворота 10-й ревизии 1858 г. (семьи Томкиных № 30 и Лариона Деляева № 129). Карточки с зелёной пометкой сверены по оригиналам сканов. Даты до 1918 г. — старый стиль (юлианский), пересчёт на новый стиль дан справочно. Исследование: И. Будков, 2026; дополнено брачными записями 20.12.2026.</footer>
+<footer>Источники: Государственный архив Ульяновской области (ГАУО), фонд 134 (Симбирская духовная консистория): оп. 10 д. 150, 151; оп. 11 д. 145; оп. 14 д. 787, д. 788, д. 790, д. 791; оп. 15 д. 74, д. 75, д. 78; оп. 32 д. 265, д. 266, д. 268, д. 269, д. 377, д. 378, д. 379; оп. 36 д. 277, 278; оп. 39 д. 394, д. 395. Сканы и расшифровки метрик — <a href="https://yandex.ru/archive" target="_blank" rel="noopener">Яндекс Поиск по архивам</a>; ревизии и перепечатки — ЕАИС <a href="https://archivesaratov.ru" target="_blank" rel="noopener">ГАСО</a> и <a href="https://forum.vgd.ru/1864/106490/0.htm?a=stdforum_view&amp;o=" target="_blank" rel="noopener">форум ВГД</a>. Распознавание (перепечатки) ревизских сказок и переписей Баевки — Галина Николаевна Молочко, информация взята с сайта <a href="https://forum.vgd.ru" target="_blank" rel="noopener">forum.vgd.ru</a>. Локальные копии оригиналов — в папке <code>IMG</code>: 20 листов метрик, 5 разворотов 9-й ревизии 1850 г. и 3 разворота 10-й ревизии 1858 г. (семьи Томкиных № 30 и Лариона Деляева № 129). Карточки с зелёной пометкой сверены по оригиналам сканов. Даты до 1918 г. — старый стиль (юлианский), пересчёт на новый стиль дан справочно. Исследование: И. Будков, 2026; дополнено брачными записями 20.12.2026.</footer>
 </div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Скан документа" hidden>
@@ -233,7 +241,7 @@ details.note a{color:var(--accent)}
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const yurl=k=>S[k].url||`https://yandex.ru/archive/catalog/${S[k].u}/${S[k].sc}`;
 const shifr=k=>S[k].lbl||S[k].lblShort||k;
-function cleanT(s){return String(s.t||shifr(s)).replace(/\s*[↗⤢]+$/,'')}
+function cleanT(s){return String(s.t||shifr(s)).replace(/\s*[↗⤢▾]+$/,'')}
 function srcLinks(ks){
   if(!ks||!ks.length)return '';
   return ks.filter(k=>S[k]).map(k=>{
@@ -241,6 +249,7 @@ function srcLinks(ks){
     if(s.img){
       return `<span style="display:inline-flex;gap:6px;white-space:nowrap;margin:1px 6px 1px 0"><a href="IMG/${encodeURIComponent(s.img)}" class="scan" data-k="${k}" title="Открыть оригинал скана: ${esc(shifr(k))}">${esc(cleanT(s))} ⤢</a><a href="${yurl(k)}" target="_blank" rel="noopener" title="${esc(shifr(k))}" style="margin:0">${s.u ? 'Я ↗' : 'источник ↗'}</a></span>`;
     }
+    if(s.ex)return `<a href="#" class="nlink" data-nk="x:${k}" title="${esc(shifr(k))}">${esc(s.t)}</a>`;
     return `<a href="${yurl(k)}" target="_blank" rel="noopener" title="${esc(shifr(k))}">${esc(cleanT(s))}${s.u ? '' : ' ↗'}</a>`;
   }).join('');
 }
@@ -266,10 +275,11 @@ function nodeHTML(n,kids){
 }
 function factsHTML(p){
   if(!p||!p.f||!p.f.length)return '';
-  const items=p.f.map(([y,t,ks,nk])=>`<li><span class="fy">${esc(y)}</span>${kinText(t)}${ks&&ks.length?`<span class="src">${srcLinks(ks)}</span>`:''}${nk?[].concat(nk).map(k=>noteHTML(k,true)).join(''):''}</li>`).join('');
+  const items=p.f.map(([y,t,ks,nk])=>`<li><span class="fy">${esc(y)}</span>${kinText(t)}${ks&&ks.length?`<span class="src">${srcLinks(ks)}</span>`:''}${[].concat(nk||[]).concat((ks||[]).filter(k=>S[k]&&S[k].ex&&!S[k].img).map(k=>'x:'+k)).map(k=>noteHTML(k,true)).join('')}</li>`).join('');
   return `<details class="refs"${p.line||p.open?' open':''}><summary>Факты и источники: ${p.f.length}</summary><ol class="facts">${items}</ol></details>`+(p.ref?noteHTML(p.ref):'');
 }
-function noteHTML(k,bare){const n=typeof NOTES!=='undefined'&&NOTES[k];return n?`<details class="note${bare?' bare':''}" data-k="${k}"><summary>${esc(n.title)}</summary><div class="nb">${n.html}</div></details>`:''}
+function noteHTML(k,bare){if(k.startsWith('x:')){const s=S[k.slice(2)];return s?`<details class="note bare xn" data-k="${k}"><summary>${esc(s.lbl)}</summary><div class="nb"><h4>${esc(s.lbl)}</h4>${s.tbl?s.tbl.map(g=>`<div class="xt"><table class="rev xtab"><thead><tr>${g.head.map((h,i)=>`<th${i===g.name?' class="xn"':''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${g.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i===g.name?' class="xn"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`).join(''):`<div class="ex">${esc(s.ex)}</div>`}<p class="small">Распознавание и перепечатка — Галина Николаевна Молочко; информация взята с сайта <a href="https://forum.vgd.ru" target="_blank" rel="noopener">forum.vgd.ru</a>. Текст приведён без правок. <a href="${esc(s.doc)}" download>файл .docx ↓</a> · <a href="${esc(s.url)}" target="_blank" rel="noopener">пост ↗</a></p></div></details>`:''}
+  const n=typeof NOTES!=='undefined'&&NOTES[k];return n?`<details class="note${bare?' bare':''}" data-k="${k}"><summary>${esc(n.title)}</summary><div class="nb">${n.html}</div></details>`:''}
 document.querySelectorAll('[data-note]').forEach(d=>d.outerHTML=noteHTML(d.dataset.note,!!d.dataset.bare));
 function el(t,c,h){const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
 function hasLine(n){
