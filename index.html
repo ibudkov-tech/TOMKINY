@@ -171,6 +171,9 @@ details.note .nb{padding:0 14px 10px;font-size:14.5px;line-height:1.5}
 details.note h4{font:700 16px var(--f-display);margin:10px 0 6px}
 ul.tree details.note ul,details.note ul{margin:0 0 6px;padding-left:20px;border-left:none;list-style:disc}ul.tree details.note li,details.note li{margin:3px 0;padding-top:0}ul.tree details.note li::before{display:none}details.note ul ul{list-style:circle}
 details.note a{color:var(--accent)}
+a.scantag{display:inline-block;font:700 10.5px/1.3 var(--f-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--line);border:1.5px solid var(--line);border-radius:3px;padding:0 5px;margin-right:8px;vertical-align:1px;text-decoration:none;white-space:nowrap}
+a.scantag:hover{background:var(--line);color:#fff}
+.scancount{color:var(--line)}
 .warnbox{background:var(--hyp-bg);border:1px solid #dcc48a;padding:10px 12px;font-size:13.5px;margin:10px 0}
 </style>
 </head>
@@ -247,7 +250,7 @@ function srcLinks(ks){
   return ks.filter(k=>S[k]).map(k=>{
     const s=S[k];
     if(s.img){
-      return `<span style="display:inline-flex;gap:6px;white-space:nowrap;margin:1px 6px 1px 0"><a href="IMG/${encodeURIComponent(s.img)}" class="scan" data-k="${k}" title="Открыть оригинал скана: ${esc(shifr(k))}">${esc(cleanT(s))} ⤢</a><a href="${yurl(k)}" target="_blank" rel="noopener" title="${esc(shifr(k))}" style="margin:0">${s.u ? 'Я ↗' : 'источник ↗'}</a></span>`;
+      return `<span style="display:inline-flex;gap:6px;white-space:nowrap;margin:1px 6px 1px 0"><a href="IMG/${encodeURIComponent(s.img)}" class="scan" data-k="${k}" title="Открыть оригинал скана: ${esc(shifr(k))}">${esc(cleanT(s))} ⤢</a>${s.ex?`<a href="#" class="nlink" data-nk="x:${k}" style="margin:0" title="Текст перепечатки">перепечатка ▾</a>`:`<a href="${yurl(k)}" target="_blank" rel="noopener" title="${esc(shifr(k))}" style="margin:0">${s.u ? 'Я ↗' : 'источник ↗'}</a>`}</span>`;
     }
     if(s.ex)return `<a href="#" class="nlink" data-nk="x:${k}" title="${esc(shifr(k))}">${esc(s.t)}</a>`;
     return `<a href="${yurl(k)}" target="_blank" rel="noopener" title="${esc(shifr(k))}">${esc(cleanT(s))}${s.u ? '' : ' ↗'}</a>`;
@@ -273,10 +276,17 @@ function nodeHTML(n,kids){
   if(p.note)h+=`<span class="note">${esc(p.note)}</span>`;
   return h+'</span>';
 }
+function scanTag(ks){
+  const sk=(ks||[]).filter(k=>S[k]&&S[k].img);
+  if(!sk.length)return '';
+  const k=sk[0];
+  return `<a href="IMG/${encodeURIComponent(S[k].img)}" class="scan scantag" data-k="${k}" title="Открыть скан: ${esc(shifr(k))}">скан${sk.length>1?' ×'+sk.length:''}</a>`;
+}
 function factsHTML(p){
   if(!p||!p.f||!p.f.length)return '';
-  const items=p.f.map(([y,t,ks,nk])=>`<li><span class="fy">${esc(y)}</span>${kinText(t)}${ks&&ks.length?`<span class="src">${srcLinks(ks)}</span>`:''}${[].concat(nk||[]).concat((ks||[]).filter(k=>S[k]&&S[k].ex&&!S[k].img).map(k=>'x:'+k)).map(k=>noteHTML(k,true)).join('')}</li>`).join('');
-  return `<details class="refs"${p.line||p.open?' open':''}><summary>Факты и источники: ${p.f.length}</summary><ol class="facts">${items}</ol></details>`+(p.ref?noteHTML(p.ref):'');
+  const items=p.f.map(([y,t,ks,nk])=>`<li><span class="fy">${esc(y)}</span>${scanTag(ks)}${kinText(t)}${ks&&ks.length?`<span class="src">${srcLinks(ks)}</span>`:''}${[].concat(nk||[]).concat((ks||[]).filter(k=>S[k]&&S[k].ex).map(k=>'x:'+k)).map(k=>noteHTML(k,true)).join('')}</li>`).join('');
+  const nScan=p.f.filter(f=>(f[2]||[]).some(k=>S[k]&&S[k].img)).length;
+  return `<details class="refs"${p.line||p.open?' open':''}><summary>Факты и источники: ${p.f.length}${nScan?` · <span class="scancount">со сканом: ${nScan}</span>`:''}</summary><ol class="facts">${items}</ol></details>`+(p.ref?noteHTML(p.ref):'');
 }
 function noteHTML(k,bare){if(k.startsWith('x:')){const s=S[k.slice(2)];return s?`<details class="note bare xn" data-k="${k}"><summary>${esc(s.lbl)}</summary><div class="nb"><h4>${esc(s.lbl)}</h4>${s.tbl?s.tbl.map(g=>`<div class="xt"><table class="rev xtab"><thead><tr>${g.head.map((h,i)=>`<th${i===g.name?' class="xn"':''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${g.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i===g.name?' class="xn"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`).join(''):`<div class="ex">${esc(s.ex)}</div>`}<p class="small">Распознавание и перепечатка — Галина Николаевна Молочко; информация взята с сайта <a href="https://forum.vgd.ru" target="_blank" rel="noopener">forum.vgd.ru</a>. Текст приведён без правок. <a href="${esc(s.doc)}" download>файл .docx ↓</a> · <a href="${esc(s.url)}" target="_blank" rel="noopener">пост ↗</a></p></div></details>`:''}
   const n=typeof NOTES!=='undefined'&&NOTES[k];return n?`<details class="note${bare?' bare':''}" data-k="${k}"><summary>${esc(n.title)}</summary><div class="nb">${n.html}</div></details>`:''}
@@ -335,7 +345,7 @@ function openLB(a){
   lbImg.onload=()=>{lbLoad.hidden=true;lbImg.style.visibility=''};
   lbImg.onerror=()=>{lbLoad.hidden=false;lbImg.style.visibility='';lbLoad.textContent='Скан не найден: '+decodeURIComponent(a.getAttribute('href'))};
   lbLoad.textContent='Загрузка скана…';lbImg.src=a.getAttribute('href');lbImg.alt=s.t;
-  document.getElementById('lbCap').innerHTML=`${esc(s.t)} — ${esc(shifr(k))} · <a href="${yurl(k)}" target="_blank" rel="noopener">${s.u ? 'Яндекс Архив ↗' : 'Страница источника ↗'}</a>`;
+  document.getElementById('lbCap').innerHTML=`${esc(cleanT(s))} — ${esc(shifr(k))} · <a href="${yurl(k)}" target="_blank" rel="noopener">${s.u ? 'Яндекс Архив ↗' : 'Страница источника ↗'}</a>`;
   lb.hidden=false;lb.classList.add('on');document.body.classList.add('lb-open');lbX.focus();
 }
 function closeLB(){lb.classList.remove('on','zoom');lb.hidden=true;document.body.classList.remove('lb-open');lbImg.removeAttribute('src');if(lbFrom)lbFrom.focus()}
